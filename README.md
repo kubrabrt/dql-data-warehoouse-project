@@ -1,4 +1,4 @@
-# Sql-data-warehoouse-project
+# Sql-data-warehouse-project
 
 Welcome to the **Data Warehouse and Analytics Project** repository :))
 
